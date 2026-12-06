@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "activated=false": {
+      "model": "herogolem:block/soul_pedestal"
+    },
+    "activated=true": {
+      "model": "herogolem:block/soul_pedestal_empty"
+    }
+  }
+}
